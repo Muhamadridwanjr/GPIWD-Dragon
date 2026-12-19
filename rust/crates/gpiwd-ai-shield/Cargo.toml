@@ -1,0 +1,8 @@
+[package]
+name = "gpiwd-ai-shield"
+version = "2.0.0-alpha.1"
+edition = "2021"
+license = "MIT"
+description = "GPIWD Dragon — Growth Protocol Intelligence WaterWall Defence (Rust rebuild)"
+
+[dependencies]
